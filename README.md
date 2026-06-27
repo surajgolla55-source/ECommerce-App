@@ -20,6 +20,7 @@ MyProject/
 cd frontend
 npm install
 npm start
+npm run dev
 ```
 
 Runs on:
@@ -46,9 +47,9 @@ http://localhost:8080
 - React
 - Spring Boot
 - Java
-- MySQL
+- PostgresSQL
 - REST API
 
 ## Author
 
-Your Name
+Suraj Golla
