@@ -10,8 +10,8 @@ A full-stack web application built using:
 
 ```text
 MyProject/
-├── frontend/
-└── backend/
+├── luxora-ecom/
+└── SpringEcom/
 ```
 
 ## Frontend Setup
